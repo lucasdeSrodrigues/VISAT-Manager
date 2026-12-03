@@ -317,6 +317,8 @@ Também foram realizados testes de sistema com Playwright para validação de fl
 
 Em resumo, mesmo com parte dos commits concentrados em integrantes específicos em determinados momentos do desenvolvimento, todo o grupo participou ativamente das decisões, validações, revisões e implementações necessárias para a evolução do VISAT Manager, colaborando para a entrega de uma solução integrada, funcional e publicada em produção.
 
+As histórias 10, 14, 1 e 15 também foram feitas por Artur Holanda, que pelo fato de estar sem computador, contribuiu pela minha conta, fazendo os commits juntamente comigo, em dupla. Além dessas histórias, também participou ativamente nas construção do backend.
+
 ## 👨‍💻Equipe
 
 - Lucas de Souza 
